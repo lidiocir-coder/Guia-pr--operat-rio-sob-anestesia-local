@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guia Pré-Operatório do Serviço de Cirurgia Oncológica de Pernambuco (SECOPE) - Hospital Perpétuo Socorro, Garanhuns-PE.">
+  <meta name="theme-color" content="#005f73">
+  <meta property="og:title" content="Guia Pré-Operatório - SECOPE">
+  <meta property="og:description" content="Informações importantes para o dia da cirurgia - 25/06/2026 às 08:00h.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://secope.github.io/guia-pre-operatorio">
+  <title>Guia Pré-Operatório - SECOPE</title>
+  <style>
+    :root {
+      --cor-primaria: #005f73;
+      --cor-secundaria: #0a9396;
+      --cor-destaque: #94d2bd;
+      --cor-fundo: #f8f9fa;
+      --cor-branco: #ffffff;
+      --cor-texto: #212529;
+      --cor-texto-claro: #495057;
+      --cor-borda: #dee2e6;
+      --cor-sucesso: #2a9d8f;
+      --cor-perigo: #e63946;
+      --sombra: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --raio: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+      background: var(--cor-fundo);
+      color: var(--cor-texto);
+      line-height: 1.6;
+    }
+
+    header, main, footer {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+      color: var(--cor-branco);
+      border-radius: 0 0 var(--raio) var(--raio);
+      box-shadow: var(--sombra);
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.6rem;
+    }
+
+    header p {
+      margin: 0.25rem 0;
+      font-size: 1rem;
+      opacity: 0.95;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.35rem 0.9rem;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background: var(--cor-branco);
+      border-radius: var(--raio);
+      padding: 1.25rem;
+      margin: 1rem 0;
+      box-shadow: var(--sombra);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: var(--cor-primaria);
+      font-size: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .card h2 .icon {
+      font-size: 1.4rem;
+    }
+
+    .info-destaque {
+      background: #e9f5f5;
+      border-left: 4px solid var(--cor-secundaria);
+      padding: 1rem;
+      border-radius: 0 var(--raio) var(--raio) 0;
+      margin: 1rem 0;
+    }
+
+    .info-destaque p {
+      margin: 0.25rem 0;
+    }
+
+    .contato-lista {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .contato-item {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.75rem;
+      border: 1px solid var(--cor-borda);
+      border-radius: var(--raio);
+      background: #fafafa;
+    }
+
+    .contato-info strong {
+      display: block;
+      color: var(--cor-primaria);
+    }
+
+    .contato-info span {
+      font-size: 0.95rem;
+      color: var(--cor-texto-claro);
+    }
+
+    .contato-botoes {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      padding: 0.55rem 0.9rem;
+      border-radius: var(--raio);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.1s, opacity 0.1s;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: #fff;
+    }
+
+    .btn-telefone {
+      background: var(--cor-primaria);
+      color: #fff;
+    }
+
+    .btn-imprimir {
+      background: var(--cor-secundaria);
+      color: #fff;
+      width: 100%;
+      margin: 0.5rem 0 1rem;
+      font-size: 1rem;
+    }
+
+    .btn-imprimir .icon {
+      font-size: 1.1rem;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    .accordion {
+      border: 1px solid var(--cor-borda);
+      border-radius: var(--raio);
+      overflow: hidden;
+      background: var(--cor-branco);
+      margin-bottom: 0.75rem;
+    }
+
+    .accordion-header {
+      width: 100%;
+      background: #f1f3f5;
+      border: none;
+      padding: 1rem;
+      text-align: left;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--cor-primaria);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .accordion-header::after {
+      content: "+";
+      font-size: 1.4rem;
+      line-height: 1;
+      transition: transform 0.2s;
+    }
+
+    .accordion[open] .accordion-header::after {
+      content: "−";
+    }
+
+    .accordion-body {
+      padding: 1rem;
+      border-top: 1px solid var(--cor-borda);
+    }
+
+    .checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--cor-borda);
+      cursor: pointer;
+      transition: background 0.15s;
+      border-radius: var(--raio);
+    }
+
+    .checklist li:hover {
+      background: #f8f9fa;
+    }
+
+    .checklist li:last-child {
+      border-bottom: none;
+    }
+
+    .checklist input[type="checkbox"] {
+      width: 1.4rem;
+      height: 1.4rem;
+      flex-shrink: 0;
+      accent-color: var(--cor-sucesso);
+      cursor: pointer;
+    }
+
+    .checklist label {
+      cursor: pointer;
+      flex: 1;
+    }
+
+    .checklist li.checked label {
+      text-decoration: line-through;
+      color: var(--cor-texto-claro);
+    }
+
+    .progresso-container {
+      margin-top: 1rem;
+    }
+
+    .progresso-label {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .progresso-barra {
+      width: 100%;
+      height: 1.25rem;
+      background: var(--cor-borda);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progresso-preenchido {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--cor-secundaria), var(--cor-sucesso));
+      transition: width 0.4s ease;
+      border-radius: 999px;
+    }
+
+    .qr-code {
+      text-align: center;
+    }
+
+    .qr-code img {
+      max-width: 180px;
+      border-radius: var(--raio);
+      box-shadow: var(--sombra);
+    }
+
+    .qr-code p {
+      font-size: 0.9rem;
+      color: var(--cor-texto-claro);
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--cor-texto-claro);
+      padding: 2rem 1rem;
+    }
+
+    footer a {
+      color: var(--cor-primaria);
+      text-decoration: none;
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.35rem;
+      }
+
+      .contato-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .contato-botoes {
+        width: 100%;
+      }
+
+      .contato-botoes .btn {
+        flex: 1;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      header {
+        border-radius: 0;
+        color: #000;
+        background: none;
+        box-shadow: none;
+        border-bottom: 2px solid var(--cor-primaria);
+      }
+
+      .btn-imprimir,
+      .contato-botoes {
+        display: none;
+      }
+
+      .card {
+        box-shadow: none;
+        border: 1px solid var(--cor-borda);
+        break-inside: avoid;
+      }
+
+      .accordion {
+        border: 1px solid var(--cor-borda);
+      }
+
+      .accordion-body {
+        display: block !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Serviço de Cirurgia Oncológica de Pernambuco</h1>
+    <p><strong>SECOPE</strong></p>
+    <p>Hospital Perpétuo Socorro, Garanhuns-PE</p>
+    <p class="badge">📅 25/06/2026 às 08:00h</p>
+  </header>
+
+  <main>
+    <button class="btn btn-imprimir" onclick="window.print()" aria-label="Imprimir guia">
+      <span class="icon">🖨️</span> Imprimir / Salvar em PDF
+    </button>
+
+    <section class="card" aria-labelledby="info-titulo">
+      <h2 id="info-titulo"><span class="icon">ℹ️</span> Informações do Procedimento</h2>
+      <div class="info-destaque">
+        <p><strong>Data:</strong> 25 de junho de 2026</p>
+        <p><strong>Horário:</strong> 08:00h</p>
+        <p><strong>Local:</strong> Hospital Perpétuo Socorro, Garanhuns-PE</p>
+        <p><strong>Chegada:</strong> Compareça com antecedência mínima de 30 minutos.</p>
+      </div>
+      <p>Em caso de qualquer alteração de saúde (febre, tosse, infecção, sangramento ou dúvidas), entre em contato com seu médico ou com a secretária imediatamente.</p>
+    </section>
+
+    <section class="card" aria-labelledby="contatos-titulo">
+      <h2 id="contatos-titulo"><span class="icon">📞</span> Contatos</h2>
+      <div class="contato-lista">
+        <div class="contato-item">
+          <div class="contato-info">
+            <strong>Dr. Lídio Carvalho</strong>
+            <span>(81) 99425-9912</span>
+          </div>
+          <div class="contato-botoes">
+            <a class="btn btn-whatsapp" href="https://wa.me/5581994259912" target="_blank" rel="noopener" aria-label="WhatsApp Dr. Lídio Carvalho">WhatsApp</a>
+            <a class="btn btn-telefone" href="tel:+5581994259912" aria-label="Ligar para Dr. Lídio Carvalho">Ligar</a>
+          </div>
+        </div>
+
+        <div class="contato-item">
+          <div class="contato-info">
+            <strong>Dr. Rogério Bellini</strong>
+            <span>(81) 99716-9776</span>
+          </div>
+          <div class="contato-botoes">
+            <a class="btn btn-whatsapp" href="https://wa.me/5581997169776" target="_blank" rel="noopener" aria-label="WhatsApp Dr. Rogério Bellini">WhatsApp</a>
+            <a class="btn btn-telefone" href="tel:+5581997169776" aria-label="Ligar para Dr. Rogério Bellini">Ligar</a>
+          </div>
+        </div>
+
+        <div class="contato-item">
+          <div class="contato-info">
+            <strong>Dr. André Marinho</strong>
+            <span>(81) 99705-9015</span>
+          </div>
+          <div class="contato-botoes">
+            <a class="btn btn-whatsapp" href="https://wa.me/5581997059015" target="_blank" rel="noopener" aria-label="WhatsApp Dr. André Marinho">WhatsApp</a>
+            <a class="btn btn-telefone" href="tel:+5581997059015" aria-label="Ligar para Dr. André Marinho">Ligar</a>
+          </div>
+        </div>
+
+        <div class="contato-item">
+          <div class="contato-info">
+            <strong>Secretária</strong>
+            <span>(87) 99153-7777</span>
+          </div>
+          <div class="contato-botoes">
+            <a class="btn btn-whatsapp" href="https://wa.me/5587991537777" target="_blank" rel="noopener" aria-label="WhatsApp Secretária">WhatsApp</a>
+            <a class="btn btn-telefone" href="tel:+5587991537777" aria-label="Ligar para Secretária">Ligar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="preparo-titulo">
+      <h2 id="preparo-titulo"><span class="icon">📝</span> Documentos e Preparo</h2>
+      <ul>
+        <li>Documento de identidade com foto (RG ou CNH) e CPF;</li>
+        <li>Cartão do convênio ou comprovante de autorização, se aplicável;</li>
+        <li>Pedido médico e resultados de exames recentes solicitados;</li>
+        <li>Lista atualizada dos medicamentos de uso contínuo;</li>
+        <li>Jejum de <strong>8 horas</strong> para sólidos e líquidos claros, conforme orientação médica;</li>
+        <li>Tomar banho com sabão simples na noite anterior e no dia do procedimento;</li>
+        <li>Usar <strong>roupas confortáveis</strong> e fáceis de retirar;</li>
+        <li>Retirar adornos (brincos, colares, anéis, piercings), maquiagem, esmalte e lentes de contato;</li>
+        <li>Levar um acompanhante responsável para o retorno para casa.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="checklist-titulo">
+      <h2 id="checklist-titulo"><span class="icon">✅</span> Checklist Interativo</h2>
+      <p>Marque os itens que já realizou. Seu progresso é salvo automaticamente neste dispositivo.</p>
+
+      <ul class="checklist" id="checklist">
+        <li><input type="checkbox" id="ck1" data-ck="ck1"><label for="ck1">Confirmo a data e o horário do procedimento</label></li>
+        <li><input type="checkbox" id="ck2" data-ck="ck2"><label for="ck2">Realizei todos os exames solicitados</label></li>
+        <li><input type="checkbox" id="ck3" data-ck="ck3"><label for="ck3">Estou seguindo o jejum de 8 horas</label></li>
+        <li><input type="checkbox" id="ck4" data-ck="ck4"><label for="ck4">Tomei banho com sabão simples</label></li>
+        <li><input type="checkbox" id="ck5" data-ck="ck5"><label for="ck5">Separei documentos de identidade e convênio</label></li>
+        <li><input type="checkbox" id="ck6" data-ck="ck6"><label for="ck6">Separei roupas confortáveis</label></li>
+        <li><input type="checkbox" id="ck7" data-ck="ck7"><label for="ck7">Retirei adornos, maquiagem, esmalte e lentes de contato</label></li>
+        <li><input type="checkbox" id="ck8" data-ck="ck8"><label for="ck8">Organizei acompanhante para o dia do procedimento</label></li>
+        <li><input type="checkbox" id="ck9" data-ck="ck9"><label for="ck9">Sei como chegar ao Hospital Perpétuo Socorro</label></li>
+        <li><input type="checkbox" id="ck10" data-ck="ck10"><label for="ck10">Entrei em contato em caso de dúvidas</label></li>
+      </ul>
+
+      <div class="progresso-container">
+        <div class="progresso-label">
+          <span>Progresso</span>
+          <span id="progresso-texto">0%</span>
+        </div>
+        <div class="progresso-barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progresso-barra-container">
+          <div class="progresso-preenchido" id="progresso-preenchido"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="duvidas-titulo">
+      <h2 id="duvidas-titulo"><span class="icon">❓</span> Dúvidas Frequentes</h2>
+
+      <details class="accordion">
+        <summary class="accordion-header">O que fazer se eu me atrasar no dia?</summary>
+        <div class="accordion-body">
+          <p>Avise imediatamente a secretária ou o médico pelo WhatsApp. Atrasos podem gerar remarcação do procedimento por questões de segurança e logística do centro cirúrgico.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary class="accordion-header">Posso tomar medicamentos na manhã da cirurgia?</summary>
+        <div class="accordion-body">
+          <p>Siga rigorosamente a orientação do seu médico. Medicamentos para pressão, diabetes ou coração podem ter horários específicos. Não tome nada por conta própria sem avisar a equipe.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary class="accordion-header">O que levar no dia?</summary>
+        <div class="accordion-body">
+          <p>Documentos, cartão do convênio, exames, lista de medicamentos, roupas confortáveis e um acompanhante. Evite levar objetos de valor.</p>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary class="accordion-header">Como será o retorno para casa?</summary>
+        <div class="accordion-body">
+          <p>Você precisará de um acompanhante responsável para acompanhá-lo após a alta. Não dirija, não opere máquinas e não tome decisões importantes nas primeiras horas após anestesia.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="card qr-code" aria-labelledby="qr-titulo">
+      <h2 id="qr-titulo"><span class="icon">📱</span> QR Code</h2>
+      <p>Escaneie com o celular para acessar este guia a qualquer momento:</p>
+      <img id="qr-img" src="" alt="QR Code do guia pré-operatório">
+      <p><small id="qr-url"></small></p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Serviço de Cirurgia Oncológica de Pernambuco (SECOPE)</strong></p>
+    <p>Hospital Perpétuo Socorro, Garanhuns-PE</p>
+    <p>Guia gerado em 25/06/2026. Dúvidas? <a href="https://wa.me/5587991537777" target="_blank" rel="noopener">Fale com a secretária</a>.</p>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY = 'secope-checklist';
+      const checklistEl = document.getElementById('checklist');
+      const progressoTexto = document.getElementById('progresso-texto');
+      const progressoPreenchido = document.getElementById('progresso-preenchido');
+      const progressoBarraContainer = document.getElementById('progresso-barra-container');
+
+      function salvarEstado() {
+        const estado = {};
+        const itens = checklistEl.querySelectorAll('input[type="checkbox"]');
+        itens.forEach(function (item) {
+          estado[item.id] = item.checked;
+        });
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(estado));
+        } catch (e) {
+          // localStorage indisponível em modo privado ou restrito
+        }
+      }
+
+      function carregarEstado() {
+        let estado = {};
+        try {
+          const salvo = localStorage.getItem(STORAGE_KEY);
+          if (salvo) estado = JSON.parse(salvo);
+        } catch (e) {
+          estado = {};
+        }
+        const itens = checklistEl.querySelectorAll('input[type="checkbox"]');
+        itens.forEach(function (item) {
+          item.checked = !!estado[item.id];
+          atualizarItem(item);
+        });
+        atualizarProgresso();
+      }
+
+      function atualizarItem(item) {
+        const li = item.closest('li');
+        if (li) {
+          li.classList.toggle('checked', item.checked);
+        }
+      }
+
+      function atualizarProgresso() {
+        const itens = checklistEl.querySelectorAll('input[type="checkbox"]');
+        const total = itens.length;
+        const marcados = Array.from(itens).filter(function (item) { return item.checked; }).length;
+        const porcentagem = total === 0 ? 0 : Math.round((marcados / total) * 100);
+        progressoTexto.textContent = porcentagem + '%';
+        progressoPreenchido.style.width = porcentagem + '%';
+        progressoBarraContainer.setAttribute('aria-valuenow', String(porcentagem));
+      }
+
+      checklistEl.addEventListener('change', function (evento) {
+        if (evento.target && evento.target.matches('input[type="checkbox"]')) {
+          atualizarItem(evento.target);
+          salvarEstado();
+          atualizarProgresso();
+        }
+      });
+
+      checklistEl.addEventListener('click', function (evento) {
+        const li = evento.target.closest('li');
+        if (li && !evento.target.matches('input[type="checkbox"]')) {
+          const checkbox = li.querySelector('input[type="checkbox"]');
+          if (checkbox) {
+            checkbox.checked = !checkbox.checked;
+            checkbox.dispatchEvent(new Event('change', { bubbles: true }));
+          }
+        }
+      });
+
+      function gerarQRCode() {
+        const url = encodeURIComponent(window.location.href);
+        const img = document.getElementById('qr-img');
+        const qrUrl = document.getElementById('qr-url');
+        img.src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + url;
+        img.onload = function () {
+          qrUrl.textContent = window.location.href;
+        };
+        img.onerror = function () {
+          qrUrl.innerHTML = 'Não foi possível gerar o QR Code. Acesse: <br><a href="' + window.location.href + '">' + window.location.href + '</a>';
+        };
+      }
+
+      function init() {
+        carregarEstado();
+        gerarQRCode();
+      }
+
+      document.addEventListener('DOMContentLoaded', init);
+    })();
+  </script>
+</body>
+</html>
